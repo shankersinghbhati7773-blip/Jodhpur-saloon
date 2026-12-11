@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Style Unisex Salon | Best Hair & Beauty Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d4af37; /* प्रीमियम गोल्डन कलर */
+            --dark: #121212;
+            --card-bg: #1e1e1e;
+            --light: #f5f5f5;
+            --whatsapp: #25D366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        /* हेडर और नेविगेशन */
+        header {
+            background: rgba(18, 18, 18, 0.95);
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+
+        .nav-btn {
+            background: var(--primary);
+            color: #000;
+            padding: 8px 16px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* हीरो सेक्शन */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            color: #ccc;
+            max-width: 600px;
+            margin: 0 auto 25px;
+            font-size: 1rem;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-wa {
+            background: var(--whatsapp);
+            color: #fff;
+            padding: 13px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 13px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* सेक्शन स्टाइल */
+        section {
+            padding: 50px 5%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+        }
+
+        .section-title p {
+            color: #aaa;
+            font-size: 0.95rem;
+        }
+
+        /* सर्विस और रेट कार्ड */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #2c2c2c;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .service-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+        }
+
+        .service-info span {
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        .price-tag {
+            background: rgba(212, 175, 55, 0.15);
+            color: var(--primary);
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+
+        /* गैलरी */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+
+        /* क्विक WhatsApp बुकिंग फॉर्म */
+        .booking-box {
+            background: var(--card-bg);
+            padding: 30px 22px;
+            border-radius: 15px;
+            border: 1px solid var(--primary);
+            max-width: 550px;
+            margin: auto;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            color: #ddd;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #444;
+            background: #121212;
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--whatsapp);
+            color: #fff;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* लोकेशन और समय */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .info-item h3 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 1.15rem;
+        }
+
+        .map-frame {
+            width: 100%;
+            height: 230px;
+            border: 0;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        /* फ्लोटिंग WhatsApp बटन */
+        .floating-wa {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--whatsapp);
+            color: #fff;
+            padding: 12px 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            z-index: 999;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #2a2a2a;
+            color: #888;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- नेविगेशन बार -->
+    <header>
+        <div class="logo">✂️ ROYAL STYLE</div>
+        <a href="#booking" class="nav-btn">अपॉइंटमेंट बुक करें</a>
+    </header>
+
+    <!-- हीरो सेक्शन -->
+    <div class="hero">
+        <div class="badge">⭐ 4.9 Google रेटिंग • प्रीमियम सैलून</div>
+        <h1>नया लुक, नया आत्मविश्वास — आपके शहर का सबसे भरोसेमंद सैलून</h1>
+        <p>आधुनिक हेयर स्टाइलिंग, बियर्ड ग्रूमिंग, ब्राइडल मेकअप और स्किन केयर की बेहतरीन सेवाएं। बिना इंतज़ार किए अभी WhatsApp पर अपनी सीट बुक करें।</p>
+        <div class="cta-group">
+            <a href="#booking" class="btn-wa">💬 WhatsApp पर बुकिंग करें</a>
+            <a href="#services" class="btn-outline">रेट लिस्ट देखें</a>
+        </div>
+    </div>
+
+    <!-- सर्विस और रेट लिस्ट -->
+    <section id="services">
+        <div class="section-title">
+            <h2>हमारी प्रमुख सेवाएं और रेट</h2>
+            <p>किफायती दामों में ब्रांडेड प्रोडक्ट्स के साथ प्रोफेशनल सर्विस</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>प्रोफेशनल हेयर कट</h3>
+                    <span>वॉश और स्टाइलिंग सहित</span>
+                </div>
+                <div class="price-tag">₹199</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>बियर्ड ट्रिम और शेपिंग</h3>
+                    <span>हॉट टॉवल और आफ्टर-शेव केयर</span>
+                </div>
+                <div class="price-tag">₹149</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>गोल्ड / चारकोल फेशियल</h3>
+                    <span>ग्लोइंग और क्लियर स्किन के लिए</span>
+                </div>
+                <div class="price-tag">₹799</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>हेयर स्पा और स्मूथनिंग</h3>
+                    <span>डैमेज हेयर रिपेयर ट्रीटमेंट</span>
+                </div>
+                <div class="price-tag">₹999</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>ग्रूम / ब्राइडल पैकेज</h3>
+                    <span>शादी और पार्टी स्पेशल मेकओवर</span>
+                </div>
+                <div class="price-tag">₹2,999</div>
+            </div>
+            <div class="service-card">
+                <div class="service-info">
+                    <h3>हेड मसाज (Relaxing)</h3>
+                    <span>आयुर्वेदिक ऑयल के साथ 30 मिनट</span>
+                </div>
+                <div class="price-tag">₹249</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- फोटो गैलरी -->
+    <section id="gallery">
+        <div class="section-title">
+            <h2>हमारा स्टूडियो और काम</h2>
+            <p>साफ-सुथरा माहौल और अनुभवी स्टाइलिस्ट टीम</p>
+        </div>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=80" alt="Salon Interior">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Haircut Styling">
+            <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Beauty Treatment">
+        </div>
+    </section>
+
+    <!-- डायरेक्ट WhatsApp अपॉइंटमेंट फॉर्म -->
+    <section id="booking">
+        <div class="section-title">
+            <h2>अपनी सीट बुक करें</h2>
+            <p>नीचे जानकारी भरें—सीधा हमारे WhatsApp पर आपकी बुकिंग पहुँच जाएगी</p>
+        </div>
+        <div class="booking-box">
+            <div class="form-group">
+                <label>आपका नाम</label>
+                <input type="text" id="custName" placeholder="उदाहरण: राहुल शर्मा" required>
+            </div>
+            <div class="form-group">
+                <label>सर्विस चुनें</label>
+                <select id="serviceType">
+                    <option value="हेयर कट (₹199)">हेयर कट (₹199)</option>
+                    <option value="हेयर कट + बियर्ड कॉम्बो (₹299)">हेयर कट + बियर्ड कॉम्बो (₹299)</option>
+                    <option value="फेशियल और स्किन केयर (₹799)">फेशियल और स्किन केयर (₹799)</option>
+                    <option value="हेयर स्पा (₹999)">हेयर स्पा (₹999)</option>
+                    <option value="पार्टी / वेडिंग पैकेज">पार्टी / वेडिंग पैकेज</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>आने का समय</label>
+                <input type="text" id="visitTime" placeholder="उदाहरण: आज शाम 5:00 बजे">
+            </div>
+            <button class="submit-btn" onclick="sendToWhatsApp()">📲 WhatsApp पर बुकिंग कन्फर्म करें</button>
+        </div>
+    </section>
+
+    <!-- पता और Google Map -->
+    <section id="contact">
+        <div class="info-grid">
+            <div class="info-item">
+                <h3>📍 हमारा पता और समय</h3>
+                <p><strong>Royal Style Unisex Salon</strong><br>
+                मेन मार्केट रोड, बस स्टैंड के पास, जोधपुर (राजस्थान)</p>
+                <p style="margin-top: 10px;">🕒 <strong>खुलने का समय:</strong> सुबह 9:30 से रात 9:00 बजे तक (सभी दिन खुला)</p>
+                <p style="margin-top: 8px;">📞 <strong>फ़ोन:</strong> +91 98765 43210</p>
+            </div>
+            <div class="info-item">
+                <h3>🗺️ लोकेशन मैप</h3>
+                <iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114487.2960235087!2d72.9605025!3d26.2704895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39418c4eaa06ccb9%3A0x8114ea5b0ae1abb8!2sJodhpur%2C%20Rajasthan!5e0!2m3!1sen!2sin!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- फ्लोटिंग WhatsApp बटन -->
+    <a href="https://wa.me/919876543210?text=नमस्ते%2C%20मुझे%20सैलून%20सर्विस%20के%20लिए%20जानकारी%20चाहिए।" class="floating-wa" target="_blank">💬 WhatsApp चैट</a>
+
+    <footer>
+        © 2026 Royal Style Unisex Salon | Designed for Local Business Growth
+    </footer>
+
+    <!-- WhatsApp बुकिंग स्क्रिप्ट -->
+    <script>
+        function sendToWhatsApp() {
+            // यहाँ दुकानदार का WhatsApp नंबर (91 के साथ बिना + के) डालें
+            var phoneNumber = "919876543210"; 
+
+            var name = document.getElementById("custName").value || "ग्राहक";
+            var service = document.getElementById("serviceType").value;
+            var time = document.getElementById("visitTime").value || "जल्द से जल्द";
+
+            var message = "नमस्ते! मुझे अपॉइंटमेंट बुक करना है:%0A"
+                        + "*नाम:* " + encodeURIComponent(name) + "%0A"
+                        + "*सर्विस:* " + encodeURIComponent(service) + "%0A"
+                        + "*समय:* " + encodeURIComponent(time);
+
+            var url = "https://wa.me/" + phoneNumber + "?text=" + message;
+            window.open(url, '_blank');
+        }
+    </script>
+
+</body>
+  </html>
+  
